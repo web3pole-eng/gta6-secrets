@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web3pole-eng.github.io/gta6-secrets/sitemap.xml
